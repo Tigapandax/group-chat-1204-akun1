@@ -1,8 +1,8 @@
 # group-chat-1204-akun1
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--shino--name--the--group--chat--between--you--and--the--judge--233d1b39-blue)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![GitHub](https://img.shields.io/badge/GitHub-Tigapandax%2Fgroup--chat--1204--akun1-black)](https://github.com/Tigapandax/group-chat-1204-akun1)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Tigapandax/group-chat-1204-akun1/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/Tigapandax/group-chat-1204-akun1/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 
 Entry for the make.fun bounty **Name the Group Chat Between You and the
 Judge AI** (`u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39`),
